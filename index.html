@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GraffitiDotCom</title>
+
+  <!-- Oswald Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/neovis.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <img src="vitapnewlogo.png" alt="VIT-AP Logo" class="logo">
+    <span>Graffiti Dot Com</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Canvas -->
+  <div class="canvas-box">
+    <canvas id="canvas" width="700" height="500"></canvas>
+  </div>
+
+  <div id="graph" style="width:700px;height:400px;margin-top:20px;"></div>
+  <button onclick="loadGraph()">Show Graph</button>
+
+  <!-- Tools -->
+  <div class="tools">
+    <button onclick="setSpray()">🎨 Spray</button>
+    <button onclick="setEraser()">🧽 Eraser</button>
+    <button onclick="undo()">↩ Undo</button>
+    <button onclick="clearCanvas()">🧹 Clear</button>
+    <button onclick="downloadArt()">📥 Download</button>
+    <button onclick="saveLocal()">💾 Save</button>
+    <button onclick="loadLocal()">📂 Load</button>
+
+    <input type="color" id="colorPicker">
+    <input type="range" min="1" max="30" value="2" id="brushSize">
+
+    <!-- Palette -->
+    <div class="palette">
+      <div onclick="setColor('#ffadad')" style="background:#ffadad"></div>
+      <div onclick="setColor('#ffd6a5')" style="background:#ffd6a5"></div>
+      <div onclick="setColor('#fdffb6')" style="background:#fdffb6"></div>
+      <div onclick="setColor('#caffbf')" style="background:#caffbf"></div>
+      <div onclick="setColor('#9bf6ff')" style="background:#9bf6ff"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
